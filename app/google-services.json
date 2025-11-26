@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "439751431036",
+    "project_id": "pet-care-journal-ce1c5",
+    "storage_bucket": "pet-care-journal-ce1c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:439751431036:android:7aee73236e530a2bd00af9",
+        "android_client_info": {
+          "package_name": "com.example.petcarejournal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3g_iALBhpq_PpB6SMuq1Ctttn5-Iue68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
